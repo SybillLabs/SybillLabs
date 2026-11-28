@@ -23,7 +23,7 @@ Ma méthode : **pratiquer en s'amusant**. Les erreurs ne sont pas des échecs, c
 
 > **⚡ *Fun fact*** : une mission de netrunning dans Cyberpunk 2077 m'a fait piger un concept réseau vu en cours.
 
-<p align="center"><b><i>Le respawn fait partie du process.</b></i></p>
+<p align="center"><b><i><ins>Le respawn fait partie du process.</ins></b></i></p>
 
 ---
 
@@ -38,9 +38,8 @@ Ma méthode : **pratiquer en s'amusant**. Les erreurs ne sont pas des échecs, c
 - 📝🪟 <a href="https://github.com/SybillLabs/ad-automation-framework">AD Automation Framework</a>  
   Automatisation et structuration modulaire de l'administration Active Directory avec PowerShell.
 
-
-
-**Vous pourrez retrouver la liste intégrale de mes projets dans 🖥️  <a href="https://github.com/SybillLabs/sysnet-practice-labs">sysnet-practice-labs</a>, qui est mon hub de labs d'administration système et réseau.**
+> [!NOTE]  
+> **Vous pourrez retrouver la liste intégrale de mes projets dans 🖥️  <a href="https://github.com/SybillLabs/sysnet-practice-labs">sysnet-practice-labs</a>, qui est mon hub de labs d'administration système et réseau.**
 
 ---
 
